@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx:*)",
+      "Bash([ -f \"/Users/sonianunez/Documents/Claude Code/.gitignore\" ])",
+      "Bash(osascript:*)",
+      "Bash(open:*)",
+      "mcp__singlegrain-gateway__googleads_list_accounts",
+      "mcp__singlegrain-gateway__googleads_get_account",
+      "mcp__singlegrain-gateway__googleads_list_keywords",
+      "mcp__singlegrain-gateway__googleads_search_terms",
+      "Bash(sort:*)",
+      "mcp__singlegrain-gateway__googleads_campaign_performance",
+      "mcp__singlegrain-gateway__googleads_keyword_performance",
+      "mcp__singlegrain-gateway__googleads_account_performance",
+      "mcp__singlegrain-gateway__googleads_list_campaigns",
+      "mcp__singlegrain-gateway__googleads_list_adgroups",
+      "mcp__singlegrain-gateway__googleads_query",
+      "mcp__singlegrain-gateway__google_drive_list",
+      "Bash(chmod:*)",
+      "Bash(cd:*)",
+      "Bash(tree:*)",
+      "Bash(env)",
+      "mcp__singlegrain-gateway__google_analytics_accounts",
+      "mcp__singlegrain-gateway__google_analytics_properties"
+    ]
+  }
+}

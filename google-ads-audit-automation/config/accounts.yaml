@@ -1,0 +1,84 @@
+asana:
+  account_id: "9552327312082"
+  api_token: "REPLACE_WITH_YOUR_ASANA_API_TOKEN"  # Add your token here when you get access
+
+accounts:
+  - name: "Schumacher Homes"
+    google_ads_id: "342-892-0141"
+    owner: "edward.hennessy@singlegrain.com"
+    collaborators:
+      - "sonia.nunez@singlegrain.com"
+      - "stephano.santos@singlegrain.com"
+    asana_project_id: "1206971811886881"
+
+  - name: "RoadGuard Interlock"
+    google_ads_id: "963-262-0331"
+    owner: "nate.spickard@singlegrain.com"
+    collaborators:
+      - "sonia.nunez@singlegrain.com"
+    asana_project_id: "1211066345948595"
+
+  - name: "Low Cost Interlock"
+    google_ads_id: "428-681-9630"
+    owner: "nate.spickard@singlegrain.com"
+    collaborators:
+      - "sonia.nunez@singlegrain.com"
+    asana_project_id: "1210056306194834"
+
+  - name: "MadCap"
+    google_ads_id: "633-371-6782"
+    owner: "james.parr@singlegrain.com"
+    collaborators:
+      - "sonia.nunez@singlegrain.com"
+    asana_project_id: "1210907953223649"
+
+  - name: "Helium10"
+    google_ads_id: "578-927-8378"
+    owner: "edward.hennessy@singlegrain.com"
+    collaborators:
+      - "james.parr@singlegrain.com"
+      - "sonia.nunez@singlegrain.com"
+    asana_project_id: "1211176305843832"
+
+  - name: "UpKeep"
+    google_ads_id: "674-208-1093"
+    owner: "nate.spickard@singlegrain.com"
+    collaborators:
+      - "james.parr@singlegrain.com"
+      - "mary.ghazaryan@singlegrain.com"
+    asana_project_id: "1211151764969466"
+
+  - name: "Smartling"
+    google_ads_id: "408-914-8662"
+    owner: "melissa.meyers@singlegrain.com"
+    collaborators:
+      - "mary.ghazaryan@singlegrain.com"
+    asana_project_id: "1211212325629848"
+
+  - name: "Spark Hire"
+    google_ads_id: "320-932-2813"
+    owner: "melissa.meyers@singlegrain.com"
+    collaborators:
+      - "mary.ghazaryan@singlegrain.com"
+    asana_project_id: "1211223085802582"
+
+  - name: "Tax Lien Code"
+    google_ads_id: "801-954-5382"
+    owner: "courtney.moore@singlegrain.com"
+    collaborators:
+      - "mary.ghazaryan@singlegrain.com"
+    asana_project_id: "1211722795714099"
+
+  - name: "Green Wave"
+    google_ads_id: "883-423-5721"
+    owner: "melissa.meyers@singlegrain.com"
+    collaborators:
+      - "mary.ghazaryan@singlegrain.com"
+    asana_project_id: "1210743020038712"
+
+  - name: "Hyperdrive"
+    google_ads_id: "911-086-8406"
+    owner: "melissa.meyers@singlegrain.com"
+    collaborators:
+      - "mary.ghazaryan@singlegrain.com"
+    asana_project_id: "1210400212968837"
